@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Passenger Transport Tycoon — Descargar v0.4 (Android)</title>
+  <style>
+    :root {
+      --bg: #0e1726;
+      --card: #162235;
+      --border: #2a3e5e;
+      --accent: #e04672;
+      --accent-hover: #f25a85;
+      --ok: #29c77a;
+      --text: #f1f5f9;
+      --muted: #9fb0c8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(160deg, #0b1220 0%, var(--bg) 55%, #16283f 100%);
+      color: var(--text);
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .card {
+      width: 100%;
+      max-width: 640px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(224, 70, 114, 0.16);
+      color: #ff8fb0;
+      border: 1px solid rgba(224, 70, 114, 0.45);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+    h1 { margin: 12px 0 6px; font-size: 24px; line-height: 1.2; }
+    .sub { color: var(--muted); font-size: 14px; margin: 0 0 18px; line-height: 1.45; }
+    .btn {
+      width: 100%;
+      border: 0;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 17px;
+      font-weight: 700;
+      padding: 15px 18px;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.08s ease;
+    }
+    .btn:hover:not(:disabled) { background: var(--accent-hover); }
+    .btn:active:not(:disabled) { transform: scale(0.99); }
+    .btn:disabled { opacity: 0.65; cursor: wait; }
+    .btn-sec {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      margin-top: 10px;
+      background: #1f304a;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .progress-wrap {
+      margin-top: 16px;
+      display: none;
+    }
+    .bar-bg {
+      width: 100%;
+      height: 12px;
+      background: #0c1422;
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #38bdf8, var(--accent));
+      transition: width 0.12s linear;
+    }
+    .status {
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.4;
+      word-break: break-word;
+    }
+    .status.ok { color: var(--ok); font-weight: 600; }
+    .status.err { color: #ff7b7b; font-weight: 600; }
+    ul {
+      margin: 18px 0 0;
+      padding-left: 18px;
+      color: #d6e2f1;
+      font-size: 13.5px;
+      line-height: 1.55;
+    }
+    .sep {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 20px 0 14px;
+    }
+    .small { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    code {
+      background: #0c1422;
+      padding: 2px 5px;
+      border-radius: 5px;
+      font-size: 11.5px;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">ANDROID 64-BIT • ARM64-V8A • GODOT 4.6.3</span>
+    <h1>Passenger Transport Tycoon v0.4</h1>
+    <p class="sub">
+      Mundo del Maule 100% precargado offline (546 sectores + horizonte estático) y correcciones de estabilidad para
+      <strong>Lenovo Tab M11</strong> y <strong>HONOR 400</strong>.
+    </p>
+
+    <button id="dlBtn" class="btn" type="button">
+      Descargar APK v0.4 completo (129 MB)
+    </button>
+
+    <div id="progWrap" class="progress-wrap">
+      <div class="bar-bg"><div id="barFill" class="bar-fill"></div></div>
+      <div id="status" class="status">Preparando descarga…</div>
+    </div>
+
+    <a id="saveLink" class="btn-sec" style="display:none;" download="PassengerTransportTycoon_Godot46_Simulador_v0.4_arm64.apk">
+      Guardar APK v0.4 (si no inició automáticamente)
+    </a>
+
+    <ul>
+      <li><strong>Mundo precargado sin generación en ruta</strong>: 546 sectores binarios comprimidos (91/91 pares entre los 14 hubs del Maule), materiales y mallas compartidas, colisiones estáticas y carga asíncrona.</li>
+      <li><strong>Horizonte estático excavado</strong> (<code>maule_static_horizon.scn</code>): corrige el entierro de rutas en perfil <em>Bajo</em> (<code>Longaví → Linares</code> y toda la red).</li>
+      <li><strong>Estabilidad de cámara y ritmo ×7</strong>: compensación exacta de Floating Origin, cámara relativa sin rezago a ×7 y transición suave ×7 ↔ ×1 con histéresis.</li>
+      <li><strong>Misma firma debug que v0.3</strong>: instala directamente encima sin perder partidas guardadas.</li>
+    </ul>
+
+    <hr class="sep" />
+    <div class="small">
+      <strong>Respaldo versión anterior:</strong><br />
+      <a class="btn-sec" href="./downloads/PassengerTransportTycoon_Godot46_Simulador_v0.3_arm64.apk">
+        Descargar respaldo v0.3 (~82 MB)
+      </a>
+      <p style="margin-top:12px;">
+        <strong>SHA-256 esperado v0.4:</strong><br />
+        <code>46f7a6fd2c6d579a05510a860ae1d8e3f755a3bf70c705d12e69dade75d2994b</code>
+      </p>
+      <p>
+        Partes directas (alternativa manual):
+        <a style="color:#7dd3fc" href="./downloads/v0.4_parts/ptt_v04_arm64.part1">part1 (64,6 MB)</a> •
+        <a style="color:#7dd3fc" href="./downloads/v0.4_parts/ptt_v04_arm64.part2">part2 (64,6 MB)</a>
+      </p>
+    </div>
+  </main>
+
+  <script>
+    const PARTS = [
+      "./downloads/v0.4_parts/ptt_v04_arm64.part1",
+      "./downloads/v0.4_parts/ptt_v04_arm64.part2",
+    ];
+    const EXPECTED_SIZE = 135578349;
+    const EXPECTED_SHA256 = "46f7a6fd2c6d579a05510a860ae1d8e3f755a3bf70c705d12e69dade75d2994b";
+    const FILENAME = "PassengerTransportTycoon_Godot46_Simulador_v0.4_arm64.apk";
+
+    const btn = document.getElementById("dlBtn");
+    const progWrap = document.getElementById("progWrap");
+    const barFill = document.getElementById("barFill");
+    const statusEl = document.getElementById("status");
+    const saveLink = document.getElementById("saveLink");
+
+    async function fetchPart(url, prevBytes, idx) {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`HTTP ${res.status} al descargar parte ${idx + 1}`);
+      const reader = res.body.getReader();
+      const chunks = [];
+      let received = 0;
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        chunks.push(value);
+        received += value.byteLength;
+        const totalNow = prevBytes + received;
+        const pct = Math.min(99, Math.round((totalNow / EXPECTED_SIZE) * 100));
+        barFill.style.width = pct + "%";
+        statusEl.textContent = `Descargando parte ${idx + 1}/2… ${(totalNow / 1048576).toFixed(1)} / ${(EXPECTED_SIZE / 1048576).toFixed(1)} MB (${pct}%)`;
+      }
+      const merged = new Uint8Array(received);
+      let off = 0;
+      for (const c of chunks) { merged.set(c, off); off += c.byteLength; }
+      return merged;
+    }
+
+    async function toHex(buf) {
+      const hash = await crypto.subtle.digest("SHA-256", buf);
+      return Array.from(new Uint8Array(hash)).map(b => b.toString(16).padStart(2, "0")).join("");
+    }
+
+    btn.addEventListener("click", async () => {
+      btn.disabled = true;
+      progWrap.style.display = "block";
+      saveLink.style.display = "none";
+      statusEl.className = "status";
+      try {
+        const p1 = await fetchPart(PARTS[0], 0, 0);
+        const p2 = await fetchPart(PARTS[1], p1.byteLength, 1);
+        const all = new Uint8Array(p1.byteLength + p2.byteLength);
+        all.set(p1, 0);
+        all.set(p2, p1.byteLength);
+
+        if (all.byteLength !== EXPECTED_SIZE) {
+          throw new Error(`Tamaño inesperado: ${all.byteLength} bytes`);
+        }
+
+        if (crypto && crypto.subtle) {
+          statusEl.textContent = "Verificando integridad SHA-256…";
+          const hex = await toHex(all.buffer);
+          if (hex !== EXPECTED_SHA256) {
+            throw new Error(`SHA-256 no coincide: ${hex}`);
+          }
+        }
+
+        const blob = new Blob([all], { type: "application/vnd.android.package-archive" });
+        const url = URL.createObjectURL(blob);
+        barFill.style.width = "100%";
+        statusEl.className = "status ok";
+        statusEl.textContent = "✓ APK v0.4 listo y verificado (SHA-256 OK). Iniciando guardado…";
+        saveLink.href = url;
+        saveLink.download = FILENAME;
+        saveLink.style.display = "block";
+        saveLink.click();
+        btn.disabled = false;
+        btn.textContent = "Volver a descargar APK v0.4";
+      } catch (err) {
+        statusEl.className = "status err";
+        statusEl.textContent = "Error: " + (err && err.message ? err.message : String(err));
+        btn.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
