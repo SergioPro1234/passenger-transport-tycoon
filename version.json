@@ -1,47 +1,65 @@
 {
-  "version_code": 11,
-  "version": "0.10.1",
+  "version_code": 12,
+  "version": "0.11.0",
   "obligatoria": false,
   "novedades": [
-    "Ahora el juego se actualiza desde aquí mismo."
+    "Red vial del Maule: 32 localidades, pueblos, costa y cordillera.",
+    "Líneas de varios tramos, como San Clemente – Talca – San Javier – Sauzal.",
+    "Modo libre: sin plata ni niveles, todo abierto.",
+    "Navegación con caminos, desvíos y próximos pueblos."
   ],
-  "tamano": 307719951,
-  "sha256": "19b3d58499c81cebddb5874a22d7166a2916003991eb87361f826e24c523052e",
+  "tamano": 461344377,
+  "sha256": "6fc64a63c21c2900cc5c43b4eb439841e2cc80853f19899cf682265daef42717",
   "partes": [
     {
-      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.10.1/parte-00",
+      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.11.0/parte-00",
       "tamano": 50331648,
-      "sha256": "3142d9bc70dbb7c1dbba58b02d19b1936816930b0ffa74e50d2d98793e35bd32"
+      "sha256": "65d78162284fa0e4e3a66af689acef1c32b70349212f875cf12425229abe1eb5"
     },
     {
-      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.10.1/parte-01",
+      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.11.0/parte-01",
       "tamano": 50331648,
-      "sha256": "bcfe3d8d125a30f142f50275e2fc956d1c52527d66ae1198a51549029578fb89"
+      "sha256": "deab6733ab72591afb17c3f9e35df3507090ff0562f3fa90a078574433836255"
     },
     {
-      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.10.1/parte-02",
+      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.11.0/parte-02",
       "tamano": 50331648,
-      "sha256": "a86f9682fcfcd8ca34ed18f9e14625b42f7faab81db5290d4412e404559eca48"
+      "sha256": "cb37709d28cb74e69b1702b10af581b0bd48f351c9cf5dd8d019bccdcc8a3ea2"
     },
     {
-      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.10.1/parte-03",
+      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.11.0/parte-03",
       "tamano": 50331648,
-      "sha256": "9e944ea8dcd3efee5d7e0d581f0bca4346a330ceea998ac1d502e57b124cd616"
+      "sha256": "69ce0169a31b4c964ba548ca090b043d247e69d3ea08455d3f2612ba07c5477d"
     },
     {
-      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.10.1/parte-04",
+      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.11.0/parte-04",
       "tamano": 50331648,
-      "sha256": "56193f98fe02619a56f1b4b802dbe77be138e5b9aec8a56dce7b224c2168c7bd"
+      "sha256": "835dce9ab40cb05e70ff408c89fe2d7b5c4b983e3e0842ab986d8fa29a6643ae"
     },
     {
-      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.10.1/parte-05",
+      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.11.0/parte-05",
       "tamano": 50331648,
-      "sha256": "b84b8d4c194f71d6bab4c3b8f0bedfb858eecc2d72ae4debe4df449b18eafed7"
+      "sha256": "2427a155eec3cef441589bc2db76b86babccf589fd6431a8b488f2cac9e4fb16"
     },
     {
-      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.10.1/parte-06",
-      "tamano": 5730063,
-      "sha256": "b853e987225ab5e4159976faf87268dfa211568e3c6fe87113d0ea1b0a7096f9"
+      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.11.0/parte-06",
+      "tamano": 50331648,
+      "sha256": "0c16dfe7cfa9c76216b678a0c5ebdbb76755d3bd54f9a8f342d59fcc8e76c16d"
+    },
+    {
+      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.11.0/parte-07",
+      "tamano": 50331648,
+      "sha256": "7854f52a87e5a10b8715620f0d60865ff04f1ac0dc926e2fa918a25b25838e6a"
+    },
+    {
+      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.11.0/parte-08",
+      "tamano": 50331648,
+      "sha256": "10fb2b562b2d928ebc253671b7a98380e4f2f539d9f7f813b6637a3c003b2224"
+    },
+    {
+      "link": "https://github.com/SergioPro1234/passenger-transport-tycoon/raw/apk-0.11.0/parte-09",
+      "tamano": 8359545,
+      "sha256": "d1e87b8e0d8f4a20b9e2bd74a7404b882a25a0d6553d36749fb75e90240b2a1c"
     }
   ]
 }
